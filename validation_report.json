@@ -1,0 +1,37 @@
+{
+  "input_file": "/mnt/data/datheon_python_tasks/data/messy_products.csv",
+  "output_file": "/mnt/data/datheon_python_tasks/outputs/clean_products.csv",
+  "rows_before": 8,
+  "rows_after": 6,
+  "rows_dropped_missing_title": 1,
+  "duplicate_rows_removed": 1,
+  "missing_required_values_before_cleaning": {
+    "title": 1,
+    "price": 1,
+    "date": 0,
+    "category": 0,
+    "url": 1
+  },
+  "invalid_or_missing_prices_after_cleaning": 1,
+  "invalid_or_missing_dates_after_cleaning": 1,
+  "input_columns": [
+    "title",
+    "price",
+    "date",
+    "category",
+    "url"
+  ],
+  "output_columns": [
+    "title",
+    "price",
+    "date",
+    "category",
+    "url"
+  ],
+  "schema_validation": {
+    "required_columns_present": true,
+    "title_non_null": true,
+    "price_numeric_or_null": true,
+    "duplicate_keys_removed": 1
+  }
+}
